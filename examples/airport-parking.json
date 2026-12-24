@@ -1,0 +1,8 @@
+{
+  "location": "LAX",
+  "parkingType": "airport",
+  "fromDate": "2027-03-12T08:00",
+  "untilDate": "2027-03-17T18:00",
+  "sortBy": "price_low_to_high",
+  "maxItems": 50
+}

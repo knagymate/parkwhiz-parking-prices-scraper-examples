@@ -1,0 +1,10 @@
+{
+  "location": "Chicago Theatre, Chicago",
+  "fromDate": "2027-03-10T08:00",
+  "untilDate": "2027-03-10T18:00",
+  "amenities": [
+    "vehicle_charging"
+  ],
+  "onlyFreeCancellation": true,
+  "maxItems": 50
+}

@@ -1,0 +1,7 @@
+{
+  "location": "Madison Square Garden, New York",
+  "fromDate": "2027-03-13T18:00",
+  "untilDate": "2027-03-13T23:00",
+  "sortBy": "distance",
+  "maxItems": 50
+}

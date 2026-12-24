@@ -1,0 +1,7 @@
+{
+  "location": "Times Square, New York",
+  "parkingType": "monthly",
+  "fromDate": "2027-03-01T00:00",
+  "sortBy": "price_low_to_high",
+  "maxItems": 50
+}

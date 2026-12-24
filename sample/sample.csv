@@ -1,0 +1,58 @@
+name,parkingType,optionName,searchedLocation,distanceMeters,rating,reviewCount,totalPrice,basePrice,feesTotal,priceCurrency,availability,spacesRemaining,isSoldOut,freeCancellation,durationHours,fromDate,scrapedAt
+425 S. Financial Pl. Garage,hourly,,233 S Wacker Dr,379,4.63,333,16.05,15,1.05,USD,limited,5,False,True,10,2027-03-10,2026-12-23
+519-527 S. Clinton Lot,hourly,,233 S Wacker Dr,598,3.91,774,17.55,15,2.55,USD,available,,False,True,10,2027-03-10,2026-12-23
+180 N. Franklin St. Garage,hourly,Self Covered,233 S Wacker Dr,689,4.44,1944,17.65,16.5,1.15,USD,available,,False,True,10,2027-03-10,2026-12-23
+311 S. Wacker Dr. Garage,hourly,,233 S Wacker Dr,179,3.37,315,18.19,17,1.19,USD,available,,False,True,10,2027-03-10,2026-12-23
+Underground Entrance - 1 S. Lower Wacker Dr. Garage,hourly,Early Bird,233 S Wacker Dr,297,3.94,2726,18.19,17,1.19,USD,available,,False,True,10,2027-03-10,2026-12-23
+430 S. Jefferson St. Lot,hourly,17.00,233 S Wacker Dr,692,,0,18.19,17,1.19,USD,limited,1,False,True,10,2027-03-10,2026-12-23
+Traders Self Park Garage,hourly,Self Covered,233 S Wacker Dr,184,4.46,1654,19.26,18,1.26,USD,available,,False,True,10,2027-03-10,2026-12-23
+590 W. Madison St. Lot,hourly,,233 S Wacker Dr,615,3.2,965,19.26,18,1.26,USD,limited,5,False,True,10,2027-03-10,2026-12-23
+Randolph Wells Self Park Garage,hourly,Self Covered,233 S Wacker Dr,641,4.53,1212,19.26,18,1.26,USD,available,,False,True,10,2027-03-10,2026-12-23
+600 S. LaSalle St. Lot,hourly,,233 S Wacker Dr,660,4.31,167,19.26,18,1.26,USD,available,,False,True,10,2027-03-10,2026-12-23
+Washington Wells Garage,hourly,Self Covered,233 S Wacker Dr,471,4.54,2845,20.33,19,1.33,USD,available,,False,True,10,2027-03-10,2026-12-23
+515 S. Financial Pl. Lot,hourly,,233 S Wacker Dr,560,3.84,365,20.33,19,1.33,USD,available,,False,True,10,2027-03-10,2026-12-23
+Presidential Towers Garage,hourly,,233 S Wacker Dr,633,4.37,463,21.06,18,3.06,USD,available,,False,True,10,2027-03-10,2026-12-23
+Washington-Franklin Garage,hourly,Self Covered,233 S Wacker Dr,493,4.37,1316,21.4,20,1.4,USD,available,,False,True,10,2027-03-10,2026-12-23
+Franklin Center Garage,hourly,BUSYONLINE,233 S Wacker Dr,219,4.62,61,24.2,22,2.2,USD,available,,False,True,10,2027-03-10,2026-12-23
+400 S. Franklin St. Lot,hourly,,233 S Wacker Dr,277,4.19,265,24.4,21,3.4,USD,available,,False,True,10,2027-03-10,2026-12-23
+500 W. Monroe St. Garage,hourly,,233 S Wacker Dr,416,4.52,1106,24.61,23,1.61,USD,available,,False,True,10,2027-03-10,2026-12-23
+405 Airport Parking LAX,airport,,LAX Airport,3553,3.86,7,51.36,48,3.36,USD,available,,False,True,130,2027-03-12,2026-12-23
+Fox Parking Lot - Los Angeles LAX - Valet,airport,Daily Outdoor Self park,LAX Airport,3385,3.25,4,63.15,54,9.15,USD,available,,False,True,130,2027-03-12,2026-12-23
+Simply Park LAX Airport Garage,airport,,LAX Airport,3588,2.75,8,70.62,66,4.62,USD,available,,False,True,130,2027-03-12,2026-12-23
+105 Airport Parking,airport,,LAX Airport,1865,4.19,21,71.58,66.9,4.68,USD,available,,False,True,130,2027-03-12,2026-12-23
+Renaissance LAX - Valet Kiosk,airport,,LAX Airport,2183,4.59,34,76.97,71.94,5.03,USD,available,,False,True,130,2027-03-12,2026-12-23
+LAX Operating- 9750 Airport Blvd (Formerly Four Points by Sheraton),airport,Uncovered Self-Park,LAX Airport,2096,4.08,13,77.04,72,5.04,USD,available,,False,True,130,2027-03-12,2026-12-23
+VPNE Park LAX (formerly known as Value Park LAX),airport,,LAX Airport,3592,3,6,79.02,65.52,13.5,USD,available,,False,True,130,2027-03-12,2026-12-23
+South Garage LAX,airport,,LAX Airport,2517,,0,80.25,75,5.25,USD,available,,False,True,130,2027-03-12,2026-12-23
+Airport Spectrum Garage LAX,airport,Self Covered,LAX Airport,2349,4.31,35,85.14,77.94,7.2,USD,available,,False,True,130,2027-03-12,2026-12-23
+Marriott Hotel LAX,airport,Covered Self-Park,LAX Airport,2058,4.48,194,90,90,0,USD,available,,False,True,130,2027-03-12,2026-12-23
+Embassy Suites LAX,airport,Self Covered,LAX Airport,1439,3.78,93,92.2,83.82,8.38,USD,available,,False,True,130,2027-03-12,2026-12-23
+Hilton Garden Inn LAX Los Angeles Airport Garage,airport,Self Covered,LAX Airport,3331,5,1,93.26,78,15.26,USD,available,,False,True,130,2027-03-12,2026-12-23
+Westin Hotel LAX,airport,Self Uncovered,LAX Airport,3050,4.61,59,101.76,96,5.76,USD,available,,False,True,130,2027-03-12,2026-12-23
+Joe's Airport Parking LAX,airport,Self Rooftop,LAX Airport,1449,4.21,115,102.46,83.7,18.76,USD,available,,False,True,130,2027-03-12,2026-12-23
+Airport Center Parking LAX,airport,Self Rooftop,LAX Airport,1820,3.93,162,102.46,83.7,18.76,USD,available,,False,True,130,2027-03-12,2026-12-23
+WallyPark LAX Premier Garage,airport,Self Rooftop,LAX Airport,2647,4.21,24,109.66,89.7,19.96,USD,available,,False,True,130,2027-03-12,2026-12-23
+Sheraton Gateway Parking LAX - Valet,airport,18.00-20.00,LAX Airport,1661,3.77,13,114.48,108,6.48,USD,available,,False,True,130,2027-03-12,2026-12-23
+Sonesta LAX,airport,,LAX Airport,1788,4.19,578,120,120,0,USD,available,,False,True,130,2027-03-12,2026-12-23
+VRC Airport Parking - 10100 Aviation Blvd. Lot,airport,Uncovered Valet,LAX Airport,2762,,0,233.7,233.7,0,USD,available,,False,True,130,2027-03-12,2026-12-23
+LAX Parking Curb Express - Valet,airport,Uncovered Valet,LAX Airport,1766,5,5,275.7,275.7,0,USD,available,,False,True,130,2027-03-12,2026-12-23
+LAZ Parking - 1633 Broadway Garage,monthly,24/7 Valet Monthly (Sedan),Times Square,361,4.17,6,275,275,0,USD,available,,False,False,,2027-03-01,2026-12-23
+LAZ Parking - 1633 Broadway Garage,monthly,24/7 Valet Monthly (Sedan),Times Square,361,3.38,8,275,275,0,USD,available,,False,False,,2027-03-01,2026-12-23
+(SP+) - 53rd Parking Corp. Garage,monthly,Monthly Parking (Sedan),Times Square,626,4.13,30,275,275,0,USD,available,,False,False,,2027-03-01,2026-12-23
+City Parking - 235 West 48th Street Garage LLC,monthly,24-Hr Monthly (Sedan),Times Square,220,3.37,803,299,299,0,USD,available,,False,False,,2027-03-01,2026-12-23
+iPark - 304 West 49th Parking Corp. Garage,monthly,Monthly Parking (Sedan),Times Square,383,3.88,4414,299,299,0,USD,available,,False,False,,2027-03-01,2026-12-23
+iPark - 851 8th Avenue Parking Corp. Garage,monthly,Monthly Parking (Sedan),Times Square,477,4.1,198,299,299,0,USD,available,,False,False,,2027-03-01,2026-12-23
+iPark - 300 Parking Garage,monthly,Day Monthly (Sedan),Times Square,747,4.28,3147,299,299,0,USD,available,,False,False,,2027-03-01,2026-12-23
+ParkRight - Marc Garage,monthly,Monthly Parking (Sedan),Times Square,583,4.6,20,300,300,0,USD,available,,False,False,,2027-03-01,2026-12-23
+ParkRight - Marc Garage,monthly,Monthly Parking Sedan car,Times Square,639,4.32,50,300,300,0,USD,available,,False,False,,2027-03-01,2026-12-23
+iPark - 311 Parking Garage,monthly,Monthly Parking (Sedan),Times Square,486,4.52,4228,325,325,0,USD,available,,False,False,,2027-03-01,2026-12-23
+City Parking - Worldwide Plaza Garage LLC,monthly,24/7 Monthly Parking (Sedan),Times Square,494,4.49,707,325,325,0,USD,available,,False,False,,2027-03-01,2026-12-23
+City Parking - Worldwide Plaza Garage LLC,monthly,24/7 Monthly Parking (Sedan),Times Square,575,4.43,348,325,325,0,USD,available,,False,False,,2027-03-01,2026-12-23
+iPark - 259 West 47th Street Parking Corp. Garage,monthly,Monthly Parking (Sedan),Times Square,198,3.4,701,349,349,0,USD,available,,False,False,,2027-03-01,2026-12-23
+(SP+) - Hilton Park Garage,monthly,Commuter rate Mon-Fri 5:00am - 8:00pm,Times Square,571,4.45,1292,349,349,0,USD,available,,False,False,,2027-03-01,2026-12-23
+iPark - 350 West 42nd Street Parking Corp. Garage,monthly,Monthly Parking (Sedan),Times Square,588,4.14,1018,349,349,0,USD,available,,False,False,,2027-03-01,2026-12-23
+GMC Parking - Eastway Garage,monthly,January Monthly Special,Times Square,270,3.44,340,349.21,349.21,0,USD,available,,False,False,,2027-03-01,2026-12-23
+(SP+) - Sheraton Midtown Garage,monthly,Monthly Parking (Sedan),Times Square,540,3.43,138,350,350,0,USD,available,,False,False,,2027-03-01,2026-12-23
+LAZ Parking - 159 W. 53rd St. Garage,monthly,24/7 Monthly (Sedan),Times Square,553,3,5,350,350,0,USD,available,,False,False,,2027-03-01,2026-12-23
+City Parking - 1350 6th Avenue Garage LLC,monthly,24/7 Monthly Parking (Sedan),Times Square,715,3.78,83,350,350,0,USD,available,,False,False,,2027-03-01,2026-12-23
+City Parking - 1350 6th Avenue Garage LLC,monthly,24/7 Monthly Parking (Sedan),Times Square,772,2.91,23,350,350,0,USD,available,,False,False,,2027-03-01,2026-12-23
