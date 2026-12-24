@@ -2,20 +2,24 @@
 
 Download parking prices and availability on ParkWhiz for any address, venue or airport in the US and Canada as JSON, CSV or Excel. Works for hourly, airport and monthly parking.
 
+ParkWhiz is a parking marketplace where drivers reserve a space in advance.
+
 These examples use the [ParkWhiz Parking Prices Scraper](https://apify.com/knagymate/parkwhiz-scraper), a hosted Actor on Apify. You need a free Apify account and an API token; you don't have to host anything. The repository holds client examples only, the Actor itself runs on Apify.
 
 > **Disclosure:** I am the author and maintainer of this Actor. This project is independent and is not affiliated with or endorsed by ParkWhiz.
 
 ## What you get
 
-- Total price for your parking window, with the base price and every fee listed separately
-- Availability, spaces left when they are limited, and a sold-out flag
-- Distance from the searched place in meters and feet
-- Free cancellation, cancellation policy and amenities such as covered, valet or EV charging
-- Average driver rating and number of ratings
-- Address, coordinates, photo links and a booking link
+- **Total price** for your parking window, with the base price and every fee listed separately (`totalPrice`, `basePrice`, `fees`)
+- **Availability**, spaces left when they are limited, and a sold-out flag (`availability`, `spacesRemaining`, `isSoldOut`)
+- **Distance** from the searched place in meters and feet (`distanceMeters`, `distanceFeet`)
+- **Free cancellation**, cancellation policy and amenities such as covered, valet or EV charging (`freeCancellation`, `cancellationPolicy`, `amenities`)
+- **Driver rating** and number of ratings (`rating`, `reviewCount`)
+- **Address, coordinates**, photo links and a booking link (`address`, `location`, `images`, `bookingUrl`)
+- **Hourly, airport and monthly parking** (`parkingType`)
+- **Filters and sorting** by price, distance, amenities and free cancellation (`maxPrice`, `maxDistanceMeters`, `amenities`, `sortBy`)
 
-All fields are described in [FIELDS.md](FIELDS.md). [sample/sample.csv](sample/sample.csv) has 57 real rows.
+[FIELDS.md](FIELDS.md) describes every input and output field, with types, defaults and allowed values. [sample/sample.csv](sample/sample.csv) has 57 real rows.
 
 ## Who it is for
 
@@ -98,21 +102,9 @@ python to_csv.py <dataset ID> results.csv
 python to_csv.py <dataset ID> results.xlsx
 ```
 
-## What it costs
-
-You pay per result plus a small start fee. ~1,000 parking listings ≈ $5.00 on the Free plan.
-
-| Results | Free plan | Gold plan and above, about |
-|---|---|---|
-| 50 parking listings | $0.25 | $0.10 |
-| 1,000 parking listings | $5.00 | $2.00 |
-| 10,000 parking listings | $50.00 | $20.00 |
-
-Prices as of December 2026; the [Store page](https://apify.com/knagymate/parkwhiz-scraper) always shows the current ones. The examples stop at 50 parking listings, and the quick start scripts also set a $0.50 limit per run.
-
 ## Use cases
 
-Paste one of these inputs into the Actor's JSON input in Apify Console, or use it as the input in the scripts above. The dates are examples, so set your own.
+Paste one of these inputs into the Actor's JSON input in Apify Console, or use it as the input in the scripts above. The dates are examples, so set your own. Every example stops at 50 parking listings or fewer.
 
 | Use case | What it does | Input | Store |
 |---|---|---|---|
@@ -123,6 +115,13 @@ Paste one of these inputs into the Actor's JSON input in Apify Console, or use i
 | Find garages with EV charging | Only parking with electric car charging and free cancellation near the Chicago Theatre, for a workday. | [ev-charging.json](examples/ev-charging.json) | [Run it](https://apify.com/knagymate/parkwhiz-scraper) |
 | Monitor prices and sold-out parking | No dates, so every run looks at 10:00 to 14:00 seven days ahead. Schedule it daily to build a history around TD Garden in Boston. | [availability-monitoring.json](examples/availability-monitoring.json) | [Run it](https://apify.com/knagymate/parkwhiz-scraper) |
 
+## Integrations
+
+- **Make, Zapier and n8n**: send new parking prices to Google Sheets, Slack or Airtable.
+- **Webhooks**: update your own app when a run finishes.
+- **Apify API**: start one run per venue from your own code, as in the scripts above.
+- **AI agents**: let an assistant look for parking through the [Apify MCP server](https://mcp.apify.com).
+
 ## FAQ
 
 **What are the limits?** One location in the US or Canada per run. The Actor returns up to 100 parking listings by default; `maxItems` changes that. A search can return fewer: in the example runs, hourly and monthly results were within about 800 meters of the searched place.
@@ -130,6 +129,8 @@ Paste one of these inputs into the Actor's JSON input in Apify Console, or use i
 **Are fees included?** Yes. `totalPrice` includes the fees for the whole parking window, and `basePrice`, `feesTotal` and `fees` show the parts. For monthly parking it is the price per month. Prices are in US or Canadian dollars, see `priceCurrency`.
 
 **How do I search an airport?** Set `parkingType` to `airport` and use the airport code, for example `LAX` or `ORD`. A longer name can match another place, so check `searchedLocation` in the results.
+
+**Does `isCheapest` mark the lowest price?** Not always. It is ParkWhiz's own cheapest pick of the search, and no row has it when your filters or `maxItems` leave that pick out. For the lowest total price, set `sortBy` to `price_low_to_high`.
 
 **Why do some rows have no price?** They are sold out for your window: `isSoldOut` is true and the price fields are empty. Set `minPrice` or `maxPrice` to leave them out.
 
@@ -144,6 +145,10 @@ Paste one of these inputs into the Actor's JSON input in Apify Console, or use i
 - [Turo Vehicle Listings Scraper](https://apify.com/knagymate/apify-turo-scraper): rental car listings on Turo, with daily prices, location and host details.
 - [Hotwire Hotel Scraper](https://apify.com/knagymate/hotwire-scraper): hotel prices, Hot Rate deals and availability on Hotwire for any travel dates.
 - [Agoda Hotel Scraper](https://apify.com/knagymate/fast-agoda-scraper): hotel prices, discounts and availability on Agoda for any city and travel dates.
+
+## Support
+
+Found a bug or need another field? Open an issue on the [Issues tab of the Actor](https://apify.com/knagymate/parkwhiz-scraper/issues). The [Store page](https://apify.com/knagymate/parkwhiz-scraper) also shows the current price.
 
 ## License
 
